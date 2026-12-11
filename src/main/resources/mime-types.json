@@ -1,0 +1,188 @@
+[
+  {
+    "mimeType": "image/jpeg",
+    "extensions": ["jpg", "jpeg"],
+    "signatures": [{"offset": 0, "bytes": "FFD8FF"}]
+  },
+  {
+    "mimeType": "image/png",
+    "extensions": ["png"],
+    "signatures": [{"offset": 0, "bytes": "89504E470D0A1A0A"}]
+  },
+  {
+    "mimeType": "image/gif",
+    "extensions": ["gif"],
+    "signatures": [{"offset": 0, "bytes": "47494638"}]
+  },
+  {
+    "mimeType": "image/bmp",
+    "extensions": ["bmp"],
+    "signatures": [{"offset": 0, "bytes": "424D"}]
+  },
+  {
+    "mimeType": "image/webp",
+    "extensions": ["webp"],
+    "signatures": [{"offset": 0, "bytes": "52494646????????57454250"}]
+  },
+  {
+    "mimeType": "image/svg+xml",
+    "extensions": ["svg"]
+  },
+  {
+    "mimeType": "application/pdf",
+    "extensions": ["pdf"],
+    "signatures": [{"offset": 0, "bytes": "25504446"}]
+  },
+  {
+    "mimeType": "text/plain",
+    "extensions": ["txt"]
+  },
+  {
+    "mimeType": "text/markdown",
+    "extensions": ["md"]
+  },
+  {
+    "mimeType": "text/csv",
+    "extensions": ["csv"]
+  },
+  {
+    "mimeType": "text/html",
+    "extensions": ["html", "htm"]
+  },
+  {
+    "mimeType": "application/rtf",
+    "extensions": ["rtf"],
+    "signatures": [{"offset": 0, "bytes": "7B5C727466"}]
+  },
+  {
+    "mimeType": "application/json",
+    "extensions": ["json"]
+  },
+  {
+    "mimeType": "application/xml",
+    "extensions": ["xml"]
+  },
+  {
+    "mimeType": "application/epub+zip",
+    "extensions": ["epub"],
+    "signatures": [{"offset": 0, "bytes": "504B0304"}]
+  },
+  {
+    "mimeType": "application/fictionbook+xml",
+    "extensions": ["fb2"]
+  },
+  {
+    "mimeType": "application/x-fictionbook+xml",
+    "extensions": []
+  },
+  {
+    "mimeType": "application/msword",
+    "extensions": ["doc"],
+    "signatures": [{"offset": 0, "bytes": "D0CF11E0A1B11AE1"}]
+  },
+  {
+    "mimeType": "application/vnd.ms-excel",
+    "extensions": ["xls"],
+    "signatures": [{"offset": 0, "bytes": "D0CF11E0A1B11AE1"}]
+  },
+  {
+    "mimeType": "application/vnd.ms-powerpoint",
+    "extensions": ["ppt"],
+    "signatures": [{"offset": 0, "bytes": "D0CF11E0A1B11AE1"}]
+  },
+  {
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "extensions": ["docx"],
+    "signatures": [{"offset": 0, "bytes": "504B0304"}]
+  },
+  {
+    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "extensions": ["xlsx"],
+    "signatures": [{"offset": 0, "bytes": "504B0304"}]
+  },
+  {
+    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    "extensions": ["pptx"],
+    "signatures": [{"offset": 0, "bytes": "504B0304"}]
+  },
+  {
+    "mimeType": "application/zip",
+    "extensions": ["zip"],
+    "signatures": [{"offset": 0, "bytes": "504B0304"}, {"offset": 0, "bytes": "504B0506"}, {"offset": 0, "bytes": "504B0708"}]
+  },
+  {
+    "mimeType": "application/x-zip-compressed",
+    "extensions": [],
+    "signatures": [{"offset": 0, "bytes": "504B0304"}]
+  },
+  {
+    "mimeType": "application/x-7z-compressed",
+    "extensions": ["7z"],
+    "signatures": [{"offset": 0, "bytes": "377ABCAF271C"}]
+  },
+  {
+    "mimeType": "application/x-rar-compressed",
+    "extensions": ["rar"],
+    "signatures": [{"offset": 0, "bytes": "52617221"}]
+  },
+  {
+    "mimeType": "application/vnd.rar",
+    "extensions": [],
+    "signatures": [{"offset": 0, "bytes": "52617221"}]
+  },
+  {
+    "mimeType": "application/gzip",
+    "extensions": ["gz"],
+    "signatures": [{"offset": 0, "bytes": "1F8B"}]
+  },
+  {
+    "mimeType": "application/x-tar",
+    "extensions": ["tar"],
+    "signatures": [{"offset": 257, "bytes": "7573746172"}]
+  },
+  {
+    "mimeType": "application/x-bzip2",
+    "extensions": ["bz2"],
+    "signatures": [{"offset": 0, "bytes": "425A68"}]
+  },
+  {
+    "mimeType": "application/x-xz",
+    "extensions": ["xz"],
+    "signatures": [{"offset": 0, "bytes": "FD377A585A00"}]
+  },
+  {
+    "mimeType": "audio/mpeg",
+    "extensions": ["mp3"],
+    "signatures": [{"offset": 0, "bytes": "494433"}, {"offset": 0, "bytes": "FFFB"}, {"offset": 0, "bytes": "FFF3"}, {"offset": 0, "bytes": "FFF2"}]
+  },
+  {
+    "mimeType": "audio/wav",
+    "extensions": ["wav"],
+    "signatures": [{"offset": 0, "bytes": "52494646????????57415645"}]
+  },
+  {
+    "mimeType": "audio/ogg",
+    "extensions": ["ogg"],
+    "signatures": [{"offset": 0, "bytes": "4F676753"}]
+  },
+  {
+    "mimeType": "video/mp4",
+    "extensions": ["mp4", "m4v"],
+    "signatures": [{"offset": 4, "bytes": "66747970"}]
+  },
+  {
+    "mimeType": "video/quicktime",
+    "extensions": ["mov"],
+    "signatures": [{"offset": 4, "bytes": "66747970"}]
+  },
+  {
+    "mimeType": "video/webm",
+    "extensions": ["webm"],
+    "signatures": [{"offset": 0, "bytes": "1A45DFA3"}]
+  },
+  {
+    "mimeType": "video/x-msvideo",
+    "extensions": ["avi"],
+    "signatures": [{"offset": 0, "bytes": "52494646????????41564920"}]
+  }
+]

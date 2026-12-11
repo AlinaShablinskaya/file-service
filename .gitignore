@@ -1,0 +1,9 @@
+build/
+.gradle/
+.idea/
+data/
+*.iml
+.DS_Store
+.env
+.env.*
+out/

@@ -1,0 +1,54 @@
+server:
+  port: ${SERVER_PORT:8101}
+
+spring:
+  application:
+    name: file_service
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/file_service}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:}
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 100MB
+  jpa:
+    hibernate:
+      ddl-auto: none
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    consumer:
+      group-id: file_service
+      auto-offset-reset: earliest
+
+app:
+  cors:
+    origins: ${FILE_SERVICE_CORS_ORIGINS:http://localhost:5173,http://localhost:8081}
+  storage:
+    dir: ${FILE_SERVICE_STORAGE_DIR:./data/files}
+    max-size-bytes:
+      image: ${FILE_SERVICE_MAX_SIZE_IMAGE:20971520}
+      video: ${FILE_SERVICE_MAX_SIZE_VIDEO:2147483648}
+      audio: ${FILE_SERVICE_MAX_SIZE_AUDIO:524288000}
+      document: ${FILE_SERVICE_MAX_SIZE_DOCUMENT:104857600}
+      archive: ${FILE_SERVICE_MAX_SIZE_ARCHIVE:524288000}
+    max-versions-per-file: ${FILE_SERVICE_MAX_VERSIONS:10}
+    version-ttl-days: ${FILE_SERVICE_VERSION_TTL_DAYS:90}
+    pending-ttl-days: ${FILE_SERVICE_PENDING_TTL_DAYS:3}
+    cleanup-cron: ${FILE_SERVICE_CLEANUP_CRON:0 0 3 * * *}
+    versions-enabled:
+      image: ${FILE_SERVICE_VERSIONS_IMAGE:true}
+      video: ${FILE_SERVICE_VERSIONS_VIDEO:false}
+      audio: ${FILE_SERVICE_VERSIONS_AUDIO:false}
+      document: ${FILE_SERVICE_VERSIONS_DOCUMENT:true}
+      archive: ${FILE_SERVICE_VERSIONS_ARCHIVE:false}
+
+security:
+  jwt:
+    secret: ${FILE_SERVICE_JWT_SECRET:}
+    expiration: ${FILE_SERVICE_JWT_EXPIRATION:86400}

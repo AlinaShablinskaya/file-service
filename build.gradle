@@ -1,0 +1,34 @@
+plugins {
+    id 'com.app.platform-parent' version '1.0.0'
+}
+
+group = 'com.app.files'
+version = '1.0-SNAPSHOT'
+
+dependencies {
+    implementation 'com.app:platform-core:1.0.7'
+    implementation 'com.app:platform-postgres:1.0.4'
+    implementation 'com.app:platform-properties:1.0.1'
+    implementation 'com.app:platform-messaging-kafka:1.0.2'
+    implementation 'com.app:platform-security:1.0.3'
+
+    implementation "org.springframework.boot:spring-boot-starter-webflux"
+    implementation "org.springframework.boot:spring-boot-flyway"
+    implementation "org.springframework.boot:spring-boot-starter-kafka"
+
+    implementation "org.flywaydb:flyway-core"
+    implementation "org.flywaydb:flyway-database-postgresql"
+
+    implementation "net.coobird:thumbnailator:0.4.20"
+    implementation "com.drewnoakes:metadata-extractor:2.18.0"
+
+    // Text extraction: DOCX (POI), DOC (POI scratchpad), PDF (PDFBox), EPUB html (jsoup), legacy charset detection.
+    implementation "org.apache.poi:poi-ooxml:5.2.5"
+    implementation "org.apache.poi:poi-scratchpad:5.2.5"
+    implementation "org.apache.pdfbox:pdfbox:3.0.5"
+    implementation "org.jsoup:jsoup:1.17.2"
+    implementation "com.github.albfernandez:juniversalchardet:2.5.0"
+    // Spell check quality metric (hunspell dictionaries in src/main/resources/dict).
+    implementation "org.apache.lucene:lucene-core:10.1.0"
+    implementation "org.apache.lucene:lucene-analysis-common:10.1.0"
+}
