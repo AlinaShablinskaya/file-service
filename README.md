@@ -65,7 +65,7 @@ the platform auth service.
 
 ## Tech stack
 
-Java 24 · Spring Boot 4 (WebFlux) · PostgreSQL + Flyway · Kafka · Gradle
+Java 24 · Spring Boot 4 (Spring MVC) · PostgreSQL + Flyway · Kafka · Gradle
 
 Apache POI (DOC/DOCX) · Apache PDFBox (PDF) · jsoup (HTML/EPUB) ·
 Lucene + Hunspell (spell check) · Thumbnailator (thumbnails) ·
